@@ -9,7 +9,7 @@ const modules = [
     icon: '🥗',
     description:
       'Food intelligence and daily nutrition management featuring Indian food awareness, meal tracking, smart planning, nutrient gap analysis, and budget-friendly ideas.',
-    owner: 'Developer 1 • Active build',
+    owner: 'Developer 1 (Pravallika) • Active build',
     to: '/nutriher',
     cta: 'Open NutriHer',
     cardClass: 'wh-module-card--nutri',
@@ -23,8 +23,8 @@ const modules = [
     badge: "Women's Health",
     icon: '🌸',
     description:
-      "Dedicated space for women's health features inside WellHer. Specific tools and workflows will be added once finalised by Developer 2.",
-    owner: 'Developer 2 • Requirements pending',
+      "Dedicated space for women's health features inside WellHer. Specific tools and workflows will be added once finalised by Oggu Shivani (Developer 2).",
+    owner: 'Developer 2 (Oggu Shivani) • Requirements pending',
     to: '/femtech',
     cta: 'View FemTech Space',
     cardClass: 'wh-module-card--fem',
@@ -38,8 +38,8 @@ const modules = [
     badge: 'Mind & Calm',
     icon: '💜',
     description:
-      'Dedicated space for mental wellness features inside WellHer. Specific tools and workflows will be added once finalised by Developer 3.',
-    owner: 'Developer 3 • Requirements pending',
+      'Dedicated space for mental wellness features inside WellHer. Specific tools and workflows will be added once finalised by Mahathi (Developer 3).',
+    owner: 'Developer 3 (Mahathi) • Requirements pending',
     to: '/mental-wellbeing',
     cta: 'View Wellbeing Space',
     cardClass: 'wh-module-card--mind',
@@ -99,7 +99,7 @@ function HomePage() {
               </span>
               <div>
                 <h3>FemTech</h3>
-                <p>Women&apos;s health module — ready for Developer 2.</p>
+                <p>Women&apos;s health module — owned by Oggu Shivani.</p>
               </div>
             </Link>
 
@@ -112,7 +112,7 @@ function HomePage() {
               </span>
               <div>
                 <h3>Mental Wellbeing</h3>
-                <p>Mental wellness module — ready for Developer 3.</p>
+                <p>Mental wellness module — owned by Mahathi.</p>
               </div>
             </Link>
           </div>

@@ -11,8 +11,9 @@ function MentalWellbeingHome() {
           </div>
           <h1 className="wh-placeholder-title">Mental Wellbeing space reserved</h1>
           <p className="wh-placeholder-text">
-            This module is owned by Developer 3. Features, pages, and workflows will be added here
-            once agreed upon and built on the Mental Wellbeing branch.
+            This module is owned by Mahathi (Developer 3, <code>mahathikanneboina-rgb</code>).
+            Features, pages, and workflows will be added here once agreed upon and built on the
+            Mental Wellbeing branch.
           </p>
           <div className="wh-placeholder-meta">
             <span>

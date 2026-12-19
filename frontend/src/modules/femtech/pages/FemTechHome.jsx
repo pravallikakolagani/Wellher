@@ -11,8 +11,9 @@ function FemTechHome() {
           </div>
           <h1 className="wh-placeholder-title">FemTech space reserved</h1>
           <p className="wh-placeholder-text">
-            This module is owned by Developer 2. Features, pages, and workflows will be added here
-            once agreed upon and built on the FemTech branch.
+            This module is owned by Oggu Shivani (Developer 2, <code>oggushivani</code>). Features,
+            pages, and workflows will be added here once agreed upon and built on the FemTech
+            branch.
           </p>
           <div className="wh-placeholder-meta">
             <span>
