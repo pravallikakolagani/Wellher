@@ -4,9 +4,9 @@ A unified, responsive women's wellness platform built by a team of three develop
 
 ## Modules
 
-- **NutriHer** (`feature/nutriher`) — Food intelligence and nutrition management (Developer 1)
-- **FemTech** (`feature/femtech`) — Women's health module (Developer 2, requirements TBD)
-- **Mental Wellbeing** (`feature/mental-wellbeing`) — Mental wellness module (Developer 3, requirements TBD)
+- **NutriHer** (`feature/nutriher`) — Food intelligence and nutrition management (Developer 1: `pravallikakolagani` • Mint green & soft green)
+- **FemTech** (`feature/femtech`) — Women's health module (Developer 2: `oggushivani` • Soft pink & pastel rose, requirements TBD)
+- **Mental Wellbeing** (`feature/mental-wellbeing`) — Mental wellness module (Developer 3: `mahathikanneboina-rgb` • Lavender & soft purple, requirements TBD)
 
 ## Tech Stack
 
