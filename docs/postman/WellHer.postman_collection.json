@@ -1,0 +1,87 @@
+{
+  "info": {
+    "name": "WellHer API",
+    "description": "Shared Postman collection for WellHer (NutriHer, FemTech, Mental Wellbeing).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:5000/api" },
+    { "key": "token", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Shared",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": { "method": "GET", "url": "{{baseUrl}}/health" }
+        },
+        {
+          "name": "FemTech Status",
+          "request": { "method": "GET", "url": "{{baseUrl}}/femtech/status" }
+        },
+        {
+          "name": "Mental Wellbeing Status",
+          "request": { "method": "GET", "url": "{{baseUrl}}/mental-wellbeing/status" }
+        }
+      ]
+    },
+    {
+      "name": "NutriHer",
+      "item": [
+        {
+          "name": "List Indian Foods",
+          "request": { "method": "GET", "url": "{{baseUrl}}/nutriher/foods?search=dosa" }
+        },
+        {
+          "name": "List Substitutions",
+          "request": { "method": "GET", "url": "{{baseUrl}}/nutriher/substitutions" }
+        },
+        {
+          "name": "Smart Meal Plan",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"calorie_goal\": 1800,\n  \"dietary_preference\": \"vegetarian\"\n}"
+            },
+            "url": "{{baseUrl}}/nutriher/smart-plan"
+          }
+        },
+        {
+          "name": "Budget Meals",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"budget_inr\": 120,\n  \"dietary_preference\": \"vegetarian\"\n}"
+            },
+            "url": "{{baseUrl}}/nutriher/budget-meals"
+          }
+        },
+        {
+          "name": "Pantry-to-Meal Suggest",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ingredients\": [\"rice\", \"toor dal\", \"tomato\", \"onion\"]\n}"
+            },
+            "url": "{{baseUrl}}/nutriher/pantry/suggest"
+          }
+        },
+        {
+          "name": "Get Daily Diary (Auth)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/nutriher/diary"
+          }
+        }
+      ]
+    }
+  ]
+}
