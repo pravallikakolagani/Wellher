@@ -1,77 +1,82 @@
-/* WellHer Shared Design Tokens — Soft Pastel Wellness Palette */
+/* WellHer Shared Design Tokens — Soft Blush, Deep Plum & Pastel Wellness Palette */
 
 :root {
-  /* Base & Neutral Surfaces */
-  --wh-bg: #fcfbfd;
+  /* Base & Neutral Surfaces (Blush-tinted canvas inspired by reference) */
+  --wh-bg: #fdf4f8;
   --wh-surface: #ffffff;
-  --wh-surface-soft: #f7f4f8;
-  --wh-surface-tint: #f9f6fb;
-  --wh-border: #eae2ee;
-  --wh-border-strong: #d8cce0;
+  --wh-surface-soft: #faeef4;
+  --wh-surface-tint: #f8e9f1;
+  --wh-border: #f0d9e5;
+  --wh-border-strong: #e3c2d4;
 
-  /* Typography Colors */
-  --wh-text: #2a2433;
-  --wh-text-muted: #625970;
-  --wh-text-subtle: #887f96;
+  /* Typography Colors (Rich Deep Plum & Soft Mauve) */
+  --wh-text: #3b1c47;
+  --wh-text-muted: #6c5174;
+  --wh-text-subtle: #947b9c;
 
-  /* Brand Accent (Balanced Rose-Plum) */
-  --wh-brand: #7d4e7d;
-  --wh-brand-dark: #5f3860;
-  --wh-brand-soft: #f4ebf4;
-  --wh-brand-glow: rgba(125, 78, 125, 0.14);
+  /* Brand Accent (Warm Berry-Rose) */
+  --wh-brand: #c7639a;
+  --wh-brand-dark: #a64a7d;
+  --wh-brand-soft: #f9e4ef;
+  --wh-brand-glow: rgba(199, 99, 154, 0.22);
 
-  /* Module 1: NutriHer (Mint Green & Soft Green) */
-  --nutri-50: #effbf5;
-  --nutri-100: #d9f5e7;
-  --nutri-200: #b5ead0;
-  --nutri-500: #2f946b;
-  --nutri-600: #227855;
-  --nutri-700: #195d42;
-  --nutri-border: #c9ecd9;
+  /* Soft Blush Banner / Ribbon Gradient */
+  --wh-blush-start: #fde8f1;
+  --wh-blush-mid: #fcf0f5;
+  --wh-blush-end: #f3e8fa;
 
-  /* Module 2: FemTech (Soft Pink & Pastel Rose) */
-  --fem-50: #fef2f6;
-  --fem-100: #fce1eb;
-  --fem-200: #f7c3d6;
-  --fem-500: #c4567e;
-  --fem-600: #a64066;
-  --fem-700: #873051;
-  --fem-border: #f3cfe0;
+  /* Module 1: NutriHer (Fresh Mint Green & Soft Green) */
+  --nutri-50: #effaf4;
+  --nutri-100: #d8f3e5;
+  --nutri-200: #b2e8cb;
+  --nutri-500: #48aa80;
+  --nutri-600: #358f69;
+  --nutri-700: #216649;
+  --nutri-border: #c6ebd7;
+
+  /* Module 2: FemTech (Soft Pink & Pastel Berry-Rose) */
+  --fem-50: #fef1f6;
+  --fem-100: #fbdce9;
+  --fem-200: #f4bbd4;
+  --fem-500: #c7639a;
+  --fem-600: #aa4a7f;
+  --fem-700: #853161;
+  --fem-border: #f2cde0;
 
   /* Module 3: Mental Wellbeing (Lavender & Soft Purple) */
-  --mind-50: #f4f0fd;
-  --mind-100: #e7ddfa;
-  --mind-200: #d1bff5;
-  --mind-500: #7252b8;
-  --mind-600: #5b3d9c;
-  --mind-700: #462d7c;
-  --mind-border: #dbd0f3;
+  --mind-50: #f6f1fe;
+  --mind-100: #eadffc;
+  --mind-200: #d7c3f7;
+  --mind-500: #9f79dc;
+  --mind-600: #825cc2;
+  --mind-700: #5c3b96;
+  --mind-border: #e0d1f7;
 
   /* Status Colors */
-  --wh-success: #2a8c63;
-  --wh-warning: #c48426;
-  --wh-danger: #c64b5f;
-  --wh-info: #4b79b8;
+  --wh-success: #41a178;
+  --wh-warning: #d4963f;
+  --wh-danger: #c95874;
+  --wh-info: #6d92d9;
 
   /* Typography */
   --wh-font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --wh-font-display: 'Fraunces', Georgia, serif;
 
   /* Radii */
-  --wh-radius-sm: 10px;
-  --wh-radius-md: 16px;
-  --wh-radius-lg: 24px;
+  --wh-radius-sm: 12px;
+  --wh-radius-md: 18px;
+  --wh-radius-lg: 26px;
   --wh-radius-pill: 999px;
 
-  /* Subtle Shadows */
-  --wh-shadow-xs: 0 1px 2px rgba(42, 36, 51, 0.04);
-  --wh-shadow-sm: 0 6px 20px rgba(42, 36, 51, 0.05);
-  --wh-shadow-md: 0 14px 36px rgba(42, 36, 51, 0.08);
-  --wh-shadow-focus: 0 0 0 4px rgba(125, 78, 125, 0.16);
+  /* Airy Blush Shadows */
+  --wh-shadow-xs: 0 1px 3px rgba(95, 42, 87, 0.05);
+  --wh-shadow-sm: 0 8px 24px rgba(138, 66, 118, 0.07);
+  --wh-shadow-md: 0 16px 38px rgba(138, 66, 118, 0.11);
+  --wh-shadow-focus: 0 0 0 4px rgba(199, 99, 154, 0.2);
 
   /* Layout */
-  --wh-container: 1160px;
-  --wh-nav-height: 72px;
+  --wh-container: 1180px;
+  --wh-nav-height: 74px;
 
   /* Motion */
   --wh-transition: 200ms cubic-bezier(0.22, 1, 0.36, 1);

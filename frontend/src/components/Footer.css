@@ -1,7 +1,7 @@
 .wh-footer {
   margin-top: auto;
   border-top: 1px solid var(--wh-border);
-  background-color: var(--wh-surface);
+  background: linear-gradient(180deg, #fff9fc 0%, var(--wh-surface-soft) 100%);
   padding-block: 2.5rem;
 }
 

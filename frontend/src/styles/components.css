@@ -24,13 +24,13 @@
 }
 
 .wh-btn-primary {
-  background-color: var(--wh-brand);
+  background: linear-gradient(135deg, var(--wh-brand), #d77fb0);
   color: #ffffff;
-  box-shadow: 0 8px 20px rgba(125, 78, 125, 0.22);
+  box-shadow: 0 8px 20px rgba(199, 99, 154, 0.25);
 }
 
 .wh-btn-primary:hover {
-  background-color: var(--wh-brand-dark);
+  background: linear-gradient(135deg, var(--wh-brand-dark), var(--wh-brand));
 }
 
 .wh-btn-secondary {
@@ -47,7 +47,7 @@
 .wh-btn-nutri {
   background-color: var(--nutri-500);
   color: #ffffff;
-  box-shadow: 0 8px 20px rgba(47, 148, 107, 0.2);
+  box-shadow: 0 8px 20px rgba(72, 170, 128, 0.22);
 }
 
 .wh-btn-nutri:hover {
@@ -57,7 +57,7 @@
 .wh-btn-fem {
   background-color: var(--fem-500);
   color: #ffffff;
-  box-shadow: 0 8px 20px rgba(196, 86, 126, 0.2);
+  box-shadow: 0 8px 20px rgba(199, 99, 154, 0.22);
 }
 
 .wh-btn-fem:hover {
@@ -67,7 +67,7 @@
 .wh-btn-mind {
   background-color: var(--mind-500);
   color: #ffffff;
-  box-shadow: 0 8px 20px rgba(114, 82, 184, 0.2);
+  box-shadow: 0 8px 20px rgba(159, 121, 220, 0.22);
 }
 
 .wh-btn-mind:hover {

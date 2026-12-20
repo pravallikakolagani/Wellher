@@ -62,59 +62,64 @@ function HomePage() {
   return (
     <>
       <section className="wh-hero">
-        <div className="wh-container wh-hero-grid">
-          <div>
-            <span className="wh-badge wh-badge-brand">Unified Women&apos;s Wellness</span>
-            <h1 className="wh-hero-title">
-              Thoughtful care for <span className="wh-hero-accent">every side</span> of you.
-            </h1>
-            <p className="wh-hero-subtitle">
-              WellHer brings nutrition intelligence, women&apos;s health, and mental wellbeing
-              together in one calm, connected platform — powered by one shared backend and database.
-            </p>
-            <div className="wh-hero-actions">
-              <Link to="/nutriher" className="wh-btn wh-btn-nutri">
-                Explore NutriHer
-              </Link>
-              <a href="#modules" className="wh-btn wh-btn-secondary">
-                View All Modules
-              </a>
+        <div className="wh-container">
+          <div className="wh-hero-banner">
+            <div className="wh-hero-grid">
+              <div>
+                <span className="wh-badge wh-badge-brand">Healthy You, Happier You</span>
+                <h1 className="wh-hero-title">
+                  Thoughtful care for <span className="wh-hero-accent">every side</span> of you.
+                </h1>
+                <p className="wh-hero-subtitle">
+                  WellHer brings nutrition intelligence, women&apos;s health, and mental wellbeing
+                  together in one calm, connected platform — powered by one shared backend and
+                  database.
+                </p>
+                <div className="wh-hero-actions">
+                  <Link to="/nutriher" className="wh-btn wh-btn-primary">
+                    Explore NutriHer
+                  </Link>
+                  <a href="#modules" className="wh-btn wh-btn-secondary">
+                    View All Modules
+                  </a>
+                </div>
+              </div>
+
+              <div className="wh-hero-visual" aria-label="WellHer module summary">
+                <Link to="/nutriher" className="wh-pillar-preview wh-pillar-preview--nutri">
+                  <span className="wh-pillar-icon wh-pillar-icon--nutri" aria-hidden="true">
+                    🥗
+                  </span>
+                  <div>
+                    <h3>NutriHer</h3>
+                    <p>Daily nutrition, Indian food intelligence &amp; AI meal scanning.</p>
+                  </div>
+                </Link>
+
+                <Link to="/femtech" className="wh-pillar-preview wh-pillar-preview--fem">
+                  <span className="wh-pillar-icon wh-pillar-icon--fem" aria-hidden="true">
+                    🌸
+                  </span>
+                  <div>
+                    <h3>FemTech</h3>
+                    <p>Women&apos;s health module — owned by Oggu Shivani.</p>
+                  </div>
+                </Link>
+
+                <Link
+                  to="/mental-wellbeing"
+                  className="wh-pillar-preview wh-pillar-preview--mind"
+                >
+                  <span className="wh-pillar-icon wh-pillar-icon--mind" aria-hidden="true">
+                    💜
+                  </span>
+                  <div>
+                    <h3>Mental Wellbeing</h3>
+                    <p>Mental wellness module — owned by Mahathi.</p>
+                  </div>
+                </Link>
+              </div>
             </div>
-          </div>
-
-          <div className="wh-hero-visual" aria-label="WellHer module summary">
-            <Link to="/nutriher" className="wh-pillar-preview wh-pillar-preview--nutri">
-              <span className="wh-pillar-icon wh-pillar-icon--nutri" aria-hidden="true">
-                🥗
-              </span>
-              <div>
-                <h3>NutriHer</h3>
-                <p>Daily nutrition, Indian food intelligence &amp; AI meal scanning.</p>
-              </div>
-            </Link>
-
-            <Link to="/femtech" className="wh-pillar-preview wh-pillar-preview--fem">
-              <span className="wh-pillar-icon wh-pillar-icon--fem" aria-hidden="true">
-                🌸
-              </span>
-              <div>
-                <h3>FemTech</h3>
-                <p>Women&apos;s health module — owned by Oggu Shivani.</p>
-              </div>
-            </Link>
-
-            <Link
-              to="/mental-wellbeing"
-              className="wh-pillar-preview wh-pillar-preview--mind"
-            >
-              <span className="wh-pillar-icon wh-pillar-icon--mind" aria-hidden="true">
-                💜
-              </span>
-              <div>
-                <h3>Mental Wellbeing</h3>
-                <p>Mental wellness module — owned by Mahathi.</p>
-              </div>
-            </Link>
           </div>
         </div>
       </section>
@@ -204,6 +209,16 @@ function HomePage() {
                 </li>
               ))}
             </ul>
+          </div>
+
+          <div className="wh-tip-ribbon" role="note">
+            <span className="wh-tip-icon" aria-hidden="true">
+              ⭐
+            </span>
+            <span>
+              <strong>Smart Tip:</strong> Pair iron-rich dals and leafy greens with vitamin C foods
+              like lemon or guava to help your body absorb nutrients better.
+            </span>
           </div>
         </div>
       </section>
