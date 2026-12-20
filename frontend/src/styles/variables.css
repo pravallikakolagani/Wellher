@@ -1,0 +1,78 @@
+/* WellHer Shared Design Tokens — Soft Pastel Wellness Palette */
+
+:root {
+  /* Base & Neutral Surfaces */
+  --wh-bg: #fcfbfd;
+  --wh-surface: #ffffff;
+  --wh-surface-soft: #f7f4f8;
+  --wh-surface-tint: #f9f6fb;
+  --wh-border: #eae2ee;
+  --wh-border-strong: #d8cce0;
+
+  /* Typography Colors */
+  --wh-text: #2a2433;
+  --wh-text-muted: #625970;
+  --wh-text-subtle: #887f96;
+
+  /* Brand Accent (Balanced Rose-Plum) */
+  --wh-brand: #7d4e7d;
+  --wh-brand-dark: #5f3860;
+  --wh-brand-soft: #f4ebf4;
+  --wh-brand-glow: rgba(125, 78, 125, 0.14);
+
+  /* Module 1: NutriHer (Mint Green & Soft Green) */
+  --nutri-50: #effbf5;
+  --nutri-100: #d9f5e7;
+  --nutri-200: #b5ead0;
+  --nutri-500: #2f946b;
+  --nutri-600: #227855;
+  --nutri-700: #195d42;
+  --nutri-border: #c9ecd9;
+
+  /* Module 2: FemTech (Soft Pink & Pastel Rose) */
+  --fem-50: #fef2f6;
+  --fem-100: #fce1eb;
+  --fem-200: #f7c3d6;
+  --fem-500: #c4567e;
+  --fem-600: #a64066;
+  --fem-700: #873051;
+  --fem-border: #f3cfe0;
+
+  /* Module 3: Mental Wellbeing (Lavender & Soft Purple) */
+  --mind-50: #f4f0fd;
+  --mind-100: #e7ddfa;
+  --mind-200: #d1bff5;
+  --mind-500: #7252b8;
+  --mind-600: #5b3d9c;
+  --mind-700: #462d7c;
+  --mind-border: #dbd0f3;
+
+  /* Status Colors */
+  --wh-success: #2a8c63;
+  --wh-warning: #c48426;
+  --wh-danger: #c64b5f;
+  --wh-info: #4b79b8;
+
+  /* Typography */
+  --wh-font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --wh-font-display: 'Fraunces', Georgia, serif;
+
+  /* Radii */
+  --wh-radius-sm: 10px;
+  --wh-radius-md: 16px;
+  --wh-radius-lg: 24px;
+  --wh-radius-pill: 999px;
+
+  /* Subtle Shadows */
+  --wh-shadow-xs: 0 1px 2px rgba(42, 36, 51, 0.04);
+  --wh-shadow-sm: 0 6px 20px rgba(42, 36, 51, 0.05);
+  --wh-shadow-md: 0 14px 36px rgba(42, 36, 51, 0.08);
+  --wh-shadow-focus: 0 0 0 4px rgba(125, 78, 125, 0.16);
+
+  /* Layout */
+  --wh-container: 1160px;
+  --wh-nav-height: 72px;
+
+  /* Motion */
+  --wh-transition: 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}

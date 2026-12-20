@@ -1,0 +1,215 @@
+/* WellHer Shared Reusable UI Components */
+
+.wh-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.72rem 1.35rem;
+  border-radius: var(--wh-radius-pill);
+  border: 1px solid transparent;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1;
+  transition: transform var(--wh-transition), background-color var(--wh-transition),
+    border-color var(--wh-transition), box-shadow var(--wh-transition);
+}
+
+.wh-btn:hover {
+  transform: translateY(-1px);
+}
+
+.wh-btn:active {
+  transform: translateY(0);
+}
+
+.wh-btn-primary {
+  background-color: var(--wh-brand);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(125, 78, 125, 0.22);
+}
+
+.wh-btn-primary:hover {
+  background-color: var(--wh-brand-dark);
+}
+
+.wh-btn-secondary {
+  background-color: var(--wh-surface);
+  color: var(--wh-text);
+  border-color: var(--wh-border-strong);
+  box-shadow: var(--wh-shadow-xs);
+}
+
+.wh-btn-secondary:hover {
+  background-color: var(--wh-surface-soft);
+}
+
+.wh-btn-nutri {
+  background-color: var(--nutri-500);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(47, 148, 107, 0.2);
+}
+
+.wh-btn-nutri:hover {
+  background-color: var(--nutri-600);
+}
+
+.wh-btn-fem {
+  background-color: var(--fem-500);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(196, 86, 126, 0.2);
+}
+
+.wh-btn-fem:hover {
+  background-color: var(--fem-600);
+}
+
+.wh-btn-mind {
+  background-color: var(--mind-500);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(114, 82, 184, 0.2);
+}
+
+.wh-btn-mind:hover {
+  background-color: var(--mind-600);
+}
+
+.wh-card {
+  background-color: var(--wh-surface);
+  border: 1px solid var(--wh-border);
+  border-radius: var(--wh-radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--wh-shadow-sm);
+}
+
+.wh-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.32rem 0.85rem;
+  border-radius: var(--wh-radius-pill);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.wh-badge-brand {
+  background-color: var(--wh-brand-soft);
+  color: var(--wh-brand-dark);
+}
+
+.wh-badge-nutri {
+  background-color: var(--nutri-100);
+  color: var(--nutri-700);
+}
+
+.wh-badge-fem {
+  background-color: var(--fem-100);
+  color: var(--fem-700);
+}
+
+.wh-badge-mind {
+  background-color: var(--mind-100);
+  color: var(--mind-700);
+}
+
+/* Module Placeholder / Shell Layout */
+.wh-placeholder-page {
+  padding-block: 4.5rem 5.5rem;
+}
+
+.wh-placeholder-card {
+  max-width: 720px;
+  margin-inline: auto;
+  text-align: center;
+  padding: 3rem 2.25rem;
+  border-radius: var(--wh-radius-lg);
+  border: 1px solid var(--wh-border);
+  background-color: var(--wh-surface);
+  box-shadow: var(--wh-shadow-sm);
+}
+
+.wh-placeholder-card--nutri {
+  background: linear-gradient(180deg, var(--nutri-50) 0%, var(--wh-surface) 60%);
+  border-color: var(--nutri-border);
+}
+
+.wh-placeholder-card--fem {
+  background: linear-gradient(180deg, var(--fem-50) 0%, var(--wh-surface) 60%);
+  border-color: var(--fem-border);
+}
+
+.wh-placeholder-card--mind {
+  background: linear-gradient(180deg, var(--mind-50) 0%, var(--wh-surface) 60%);
+  border-color: var(--mind-border);
+}
+
+.wh-placeholder-icon {
+  width: 64px;
+  height: 64px;
+  margin: 1.25rem auto 1.25rem;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  font-size: 1.75rem;
+}
+
+.wh-placeholder-icon--nutri {
+  background-color: var(--nutri-100);
+  color: var(--nutri-700);
+}
+
+.wh-placeholder-icon--fem {
+  background-color: var(--fem-100);
+  color: var(--fem-700);
+}
+
+.wh-placeholder-icon--mind {
+  background-color: var(--mind-100);
+  color: var(--mind-700);
+}
+
+.wh-placeholder-title {
+  font-family: var(--wh-font-display);
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.wh-placeholder-text {
+  color: var(--wh-text-muted);
+  max-width: 54ch;
+  margin: 0 auto 1.75rem;
+}
+
+.wh-placeholder-meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.75rem 1.15rem;
+  border-radius: var(--wh-radius-md);
+  background-color: var(--wh-surface-soft);
+  color: var(--wh-text-muted);
+  font-size: 0.875rem;
+  margin-bottom: 2rem;
+}
+
+.wh-placeholder-meta code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.82rem;
+  color: var(--wh-text);
+}
+
+.wh-placeholder-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+@media (max-width: 640px) {
+  .wh-placeholder-card {
+    padding: 2.25rem 1.25rem;
+  }
+}

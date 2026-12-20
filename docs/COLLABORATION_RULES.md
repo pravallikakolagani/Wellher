@@ -4,13 +4,11 @@ One shared repository (`Wellher`), one shared frontend (`frontend/`), one shared
 
 ## Team & Module Ownership
 
-| Role | Module | Branch | Primary Folders |
-|---|---|---|---|
-| Developer 1 (Project Owner) | Home page, shared foundation & NutriHer | `feature/nutriher` | `frontend/src/pages/Home/`, `frontend/src/modules/nutriher/`, `backend/src/modules/nutriher/` |
-| Developer 2 | FemTech | `feature/femtech` | `frontend/src/modules/femtech/`, `backend/src/modules/femtech/` |
-| Developer 3 | Mental Wellbeing | `feature/mental-wellbeing` | `frontend/src/modules/mental-wellbeing/`, `backend/src/modules/mental-wellbeing/` |
-
-Collaborator GitHub handles: `oggushivani`, `mahathikanneboina-rgb` *(confirm exact module assignment in team chat before starting Stage 6)*.
+| Role | GitHub Handle | Module & Theme | Branch | Primary Folders |
+|---|---|---|---|---|
+| Developer 1 (Project Owner) | `pravallikakolagani` | Home page, shared foundation & **NutriHer** (Mint green & soft green) | `feature/nutriher` | `frontend/src/pages/Home/`, `frontend/src/modules/nutriher/`, `backend/src/modules/nutriher/` |
+| Developer 2 | `oggushivani` | **FemTech** (Soft pink & pastel rose) | `feature/femtech` | `frontend/src/modules/femtech/`, `backend/src/modules/femtech/` |
+| Developer 3 | `mahathikanneboina-rgb` | **Mental Wellbeing** (Lavender & soft purple) | `feature/mental-wellbeing` | `frontend/src/modules/mental-wellbeing/`, `backend/src/modules/mental-wellbeing/` |
 
 ## Branch Strategy
 

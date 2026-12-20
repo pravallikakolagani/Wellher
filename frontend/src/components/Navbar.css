@@ -1,0 +1,150 @@
+.wh-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: var(--wh-nav-height);
+  display: flex;
+  align-items: center;
+  background-color: rgba(252, 251, 253, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--wh-border);
+}
+
+.wh-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.wh-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--wh-font-display);
+  font-size: 1.38rem;
+  font-weight: 700;
+  color: var(--wh-text);
+  letter-spacing: -0.02em;
+}
+
+.wh-brand-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--nutri-200), var(--fem-200), var(--mind-200));
+  color: var(--wh-text);
+  font-size: 1.05rem;
+  box-shadow: var(--wh-shadow-xs);
+}
+
+.wh-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.wh-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--wh-radius-pill);
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--wh-text-muted);
+  transition: background-color var(--wh-transition), color var(--wh-transition);
+}
+
+.wh-nav-link:hover {
+  background-color: var(--wh-surface-soft);
+  color: var(--wh-text);
+}
+
+.wh-nav-link.active {
+  background-color: var(--wh-brand-soft);
+  color: var(--wh-brand-dark);
+  font-weight: 600;
+}
+
+.wh-nav-link--nutri.active {
+  background-color: var(--nutri-100);
+  color: var(--nutri-700);
+}
+
+.wh-nav-link--fem.active {
+  background-color: var(--fem-100);
+  color: var(--fem-700);
+}
+
+.wh-nav-link--mind.active {
+  background-color: var(--mind-100);
+  color: var(--mind-700);
+}
+
+.wh-nav-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.wh-nav-dot--nutri {
+  background-color: var(--nutri-500);
+}
+
+.wh-nav-dot--fem {
+  background-color: var(--fem-500);
+}
+
+.wh-nav-dot--mind {
+  background-color: var(--mind-500);
+}
+
+.wh-menu-toggle {
+  display: none;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--wh-radius-sm);
+  border: 1px solid var(--wh-border-strong);
+  background-color: var(--wh-surface);
+  color: var(--wh-text);
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .wh-menu-toggle {
+    display: inline-flex;
+  }
+
+  .wh-nav-links {
+    display: none;
+    position: absolute;
+    top: var(--wh-nav-height);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    padding: 0.85rem 1rem 1.15rem;
+    background-color: var(--wh-surface);
+    border-bottom: 1px solid var(--wh-border);
+    box-shadow: var(--wh-shadow-md);
+  }
+
+  .wh-nav-links.is-open {
+    display: flex;
+  }
+
+  .wh-nav-link {
+    padding: 0.75rem 1rem;
+    border-radius: var(--wh-radius-sm);
+  }
+}
