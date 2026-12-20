@@ -13,20 +13,20 @@ const TODAY_LABEL = new Intl.DateTimeFormat('en-IN', {
 
 const quickActions = [
   {
-    to: '/nutriher',
+    to: '/nutriher?tab=diary',
     label: 'Log Nutrition',
     icon: '🥗',
     iconClass: 'wh-quick-icon--nutri',
     featured: true,
   },
   {
-    to: '/nutriher',
+    to: '/nutriher?tab=scanner',
     label: 'AI Food Scanner',
     icon: '📸',
     iconClass: 'wh-quick-icon--scan',
   },
   {
-    to: '/nutriher',
+    to: '/nutriher?tab=planner',
     label: 'Budget Meals',
     icon: '🪙',
     iconClass: 'wh-quick-icon--budget',

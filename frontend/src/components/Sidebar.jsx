@@ -3,11 +3,12 @@ import wellherLogo from '../assets/wellher-lotus.svg'
 import './Sidebar.css'
 
 const nutriherSubItems = [
-  { label: 'Food Diary', to: '/nutriher' },
-  { label: 'AI Food Scanner', to: '/nutriher' },
-  { label: 'Meal Planner', to: '/nutriher' },
-  { label: 'Budget Meals', to: '/nutriher' },
-  { label: 'Gap Analyzer', to: '/nutriher' },
+  { label: 'Food Diary', to: '/nutriher?tab=diary' },
+  { label: 'AI Food Scanner', to: '/nutriher?tab=scanner' },
+  { label: 'Meal Planner', to: '/nutriher?tab=planner' },
+  { label: 'Budget Meals', to: '/nutriher?tab=planner' },
+  { label: 'Gap Analyzer', to: '/nutriher?tab=insights' },
+  { label: 'Swaps & Pantry', to: '/nutriher?tab=tools' },
 ]
 
 function Sidebar({ isOpen, onClose }) {
