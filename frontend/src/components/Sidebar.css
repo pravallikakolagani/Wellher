@@ -1,0 +1,148 @@
+.wh-sidebar {
+  width: 236px;
+  flex-shrink: 0;
+  background: linear-gradient(180deg, #fff6fa 0%, #fcebf3 100%);
+  border-right: 1px solid var(--wh-border);
+  padding: 1.25rem 0.9rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.wh-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.wh-side-link {
+  display: flex;
+  align-items: center;
+  gap: 0.72rem;
+  padding: 0.68rem 0.95rem;
+  border-radius: var(--wh-radius-pill);
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--wh-text);
+  transition: background-color var(--wh-transition), color var(--wh-transition),
+    box-shadow var(--wh-transition);
+}
+
+.wh-side-link:hover {
+  background-color: rgba(255, 255, 255, 0.78);
+}
+
+.wh-side-link.active {
+  background: linear-gradient(135deg, #d76ea5 0%, #c05892 100%);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 8px 18px rgba(192, 88, 146, 0.28);
+}
+
+.wh-side-icon {
+  width: 22px;
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.wh-side-group {
+  margin-top: 0.2rem;
+}
+
+.wh-side-sublist {
+  list-style: none;
+  margin: 0.25rem 0 0.4rem 1.45rem;
+  padding: 0.1rem 0 0.1rem 0.85rem;
+  border-left: 1.5px solid var(--wh-border-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.wh-side-sublink {
+  display: block;
+  padding: 0.36rem 0.65rem;
+  border-radius: var(--wh-radius-sm);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--wh-text-muted);
+  transition: background-color var(--wh-transition), color var(--wh-transition);
+}
+
+.wh-side-sublink:hover {
+  background-color: rgba(255, 255, 255, 0.75);
+  color: var(--wh-text);
+}
+
+.wh-side-badge {
+  margin-left: auto;
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.14rem 0.45rem;
+  border-radius: var(--wh-radius-pill);
+  background-color: rgba(255, 255, 255, 0.75);
+  color: var(--wh-text-subtle);
+}
+
+.wh-side-link.active .wh-side-badge {
+  background-color: rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+}
+
+/* Bottom Botanical Card */
+.wh-sidebar-footer-card {
+  margin-top: auto;
+  padding: 1.25rem 1rem 1.15rem;
+  border-radius: var(--wh-radius-md);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.76) 0%, rgba(251, 224, 237, 0.78) 100%);
+  border: 1px solid var(--fem-border);
+  text-align: center;
+}
+
+.wh-sidebar-lotus {
+  width: 56px;
+  height: auto;
+  margin: 0 auto 0.55rem;
+  opacity: 0.9;
+}
+
+.wh-sidebar-mantra {
+  font-family: var(--wh-font-script);
+  font-size: 1.32rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--wh-brand-dark);
+}
+
+.wh-sidebar-backdrop {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .wh-sidebar {
+    position: fixed;
+    top: 76px;
+    bottom: 0;
+    left: 0;
+    z-index: 60;
+    transform: translateX(-100%);
+    transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: var(--wh-shadow-md);
+    overflow-y: auto;
+  }
+
+  .wh-sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .wh-sidebar-backdrop.is-open {
+    display: block;
+    position: fixed;
+    inset: 76px 0 0 0;
+    z-index: 55;
+    background-color: rgba(59, 28, 71, 0.2);
+    backdrop-filter: blur(2px);
+  }
+}

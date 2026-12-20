@@ -61,6 +61,7 @@
   /* Typography */
   --wh-font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --wh-font-display: 'Fraunces', Georgia, serif;
+  --wh-font-script: 'Caveat', cursive;
 
   /* Radii */
   --wh-radius-sm: 12px;

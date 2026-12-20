@@ -1,76 +1,95 @@
-import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import wellherLogo from '../assets/wellher-lotus.svg'
 import './Navbar.css'
 
-const navItems = [
-  { to: '/', label: 'Home', end: true, modifier: '' },
-  { to: '/nutriher', label: 'NutriHer', end: false, modifier: 'nutri' },
-  { to: '/femtech', label: 'FemTech', end: false, modifier: 'fem' },
+const modulePills = [
+  {
+    to: '/nutriher',
+    title: 'NutriHer',
+    subtitle: 'Eat Smart. Live Well.',
+    icon: '🍎',
+    modifier: 'nutri',
+  },
+  {
+    to: '/femtech',
+    title: 'FemTech',
+    subtitle: 'Thrive Every Stage',
+    icon: '♀',
+    modifier: 'fem',
+  },
   {
     to: '/mental-wellbeing',
-    label: 'Mental Wellbeing',
-    end: false,
+    title: 'Mental Wellbeing',
+    subtitle: 'Mind Calm. Life Balanced.',
+    icon: '🧠',
     modifier: 'mind',
   },
 ]
 
-function Navbar() {
-  const [menuOpen, setMenuOpen] = useState(false)
-
-  const handleClose = () => setMenuOpen(false)
-
+function Navbar({ onToggleSidebar, sidebarOpen }) {
   return (
     <header className="wh-header">
-      <div className="wh-container wh-nav-inner">
-        <Link to="/" className="wh-brand" onClick={handleClose}>
-          <img src={wellherLogo} alt="" className="wh-brand-logo" />
-          <span className="wh-brand-text">
-            <span className="wh-brand-name">WellHer</span>
-            <span className="wh-brand-tagline">Healthy You, Happier You</span>
-          </span>
-        </Link>
+      <div className="wh-topbar-inner">
+        <div className="wh-topbar-left">
+          <button
+            type="button"
+            className="wh-menu-toggle"
+            aria-label="Toggle sidebar navigation"
+            aria-expanded={sidebarOpen}
+            onClick={onToggleSidebar}
+          >
+            {sidebarOpen ? '✕' : '☰'}
+          </button>
 
-        <button
-          type="button"
-          className="wh-menu-toggle"
-          aria-label="Toggle navigation menu"
-          aria-expanded={menuOpen}
-          onClick={() => setMenuOpen((prev) => !prev)}
-        >
-          {menuOpen ? '✕' : '☰'}
-        </button>
+          <Link to="/" className="wh-brand">
+            <img src={wellherLogo} alt="" className="wh-brand-logo" />
+            <span className="wh-brand-text">
+              <span className="wh-brand-name">WellHer</span>
+              <span className="wh-brand-tagline">Healthy You, Happier You ♡</span>
+            </span>
+          </Link>
+        </div>
 
-        <nav aria-label="Primary navigation">
-          <ul className={`wh-nav-links ${menuOpen ? 'is-open' : ''}`}>
-            {navItems.map((item) => (
-              <li key={item.to}>
-                <NavLink
-                  to={item.to}
-                  end={item.end}
-                  onClick={handleClose}
-                  className={({ isActive }) =>
-                    [
-                      'wh-nav-link',
-                      item.modifier ? `wh-nav-link--${item.modifier}` : '',
-                      isActive ? 'active' : '',
-                    ]
-                      .filter(Boolean)
-                      .join(' ')
-                  }
-                >
-                  {item.modifier && (
-                    <span
-                      className={`wh-nav-dot wh-nav-dot--${item.modifier}`}
-                      aria-hidden="true"
-                    />
-                  )}
-                  {item.label}
-                </NavLink>
-              </li>
-            ))}
-          </ul>
+        <span className="wh-topbar-divider" aria-hidden="true" />
+
+        <nav className="wh-pill-nav" aria-label="Module quick navigation">
+          {modulePills.map((pill) => (
+            <NavLink
+              key={pill.to}
+              to={pill.to}
+              className={({ isActive }) =>
+                ['wh-pill-tab', `wh-pill-tab--${pill.modifier}`, isActive ? 'active' : '']
+                  .filter(Boolean)
+                  .join(' ')
+              }
+            >
+              <span
+                className={`wh-pill-icon wh-pill-icon--${pill.modifier}`}
+                aria-hidden="true"
+              >
+                {pill.icon}
+              </span>
+              <span className="wh-pill-text">
+                <span className="wh-pill-title">{pill.title}</span>
+                <span className="wh-pill-sub">{pill.subtitle}</span>
+              </span>
+            </NavLink>
+          ))}
         </nav>
+
+        <div className="wh-topbar-right">
+          <Link to="/nutriher" className="wh-icon-btn" aria-label="Open NutriHer updates">
+            <span aria-hidden="true">🔔</span>
+            <span className="wh-notif-dot" aria-hidden="true" />
+          </Link>
+
+          <div className="wh-user-chip" aria-label="Active workspace profile">
+            <span className="wh-avatar" aria-hidden="true">
+              W
+            </span>
+            <span className="wh-user-name">WellHer</span>
+          </div>
+        </div>
       </div>
     </header>
   )

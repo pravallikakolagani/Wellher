@@ -78,6 +78,19 @@ button {
   flex-direction: column;
 }
 
+.wh-workspace-frame {
+  flex: 1;
+  display: flex;
+  min-height: calc(100vh - 76px);
+}
+
+.wh-workspace-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
 .wh-main {
   flex: 1;
 }
