@@ -16,7 +16,18 @@
 .wh-footer-brand {
   display: flex;
   flex-direction: column;
-  gap: 0.3rem;
+  gap: 0.35rem;
+}
+
+.wh-footer-brand-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.wh-footer-logo {
+  width: 34px;
+  height: auto;
 }
 
 .wh-footer-title {

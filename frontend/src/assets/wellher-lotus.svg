@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 82" fill="none" role="img" aria-label="WellHer lotus logo">
+  <defs>
+    <linearGradient id="lotusFill" x1="60" y1="8" x2="60" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffd9ec" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#f7b3d6" stop-opacity="0.48" />
+    </linearGradient>
+    <linearGradient id="lotusStroke" x1="18" y1="22" x2="102" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d25095" />
+      <stop offset="50%" stop-color="#df4d98" />
+      <stop offset="100%" stop-color="#c84c8e" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Left Petal -->
+  <path
+    d="M60 66 C48 74 24 72 12 42 C32 39 50 47 60 66 Z"
+    fill="url(#lotusFill)"
+    stroke="url(#lotusStroke)"
+    stroke-width="3.2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Outer Right Petal -->
+  <path
+    d="M60 66 C72 74 96 72 108 42 C88 39 70 47 60 66 Z"
+    fill="url(#lotusFill)"
+    stroke="url(#lotusStroke)"
+    stroke-width="3.2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner Left Petal -->
+  <path
+    d="M60 66 C39 62 29 44 31 20 C49 27 59 42 60 66 Z"
+    fill="url(#lotusFill)"
+    stroke="url(#lotusStroke)"
+    stroke-width="3.2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner Right Petal -->
+  <path
+    d="M60 66 C81 62 91 44 89 20 C71 27 61 42 60 66 Z"
+    fill="url(#lotusFill)"
+    stroke="url(#lotusStroke)"
+    stroke-width="3.2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Center Petal -->
+  <path
+    d="M60 66 C41 49 43 26 60 9 C77 26 79 49 60 66 Z"
+    fill="url(#lotusFill)"
+    stroke="url(#lotusStroke)"
+    stroke-width="3.2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Delicate Inner Center Veins (overlapping curve look) -->
+  <path
+    d="M60 66 C60 54 55 44 48 39"
+    stroke="url(#lotusStroke)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    opacity="0.72"
+  />
+  <path
+    d="M60 66 C60 54 65 44 72 39"
+    stroke="url(#lotusStroke)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    opacity="0.72"
+  />
+</svg>

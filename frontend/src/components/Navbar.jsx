@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
+import wellherLogo from '../assets/wellher-lotus.svg'
 import './Navbar.css'
 
 const navItems = [
@@ -23,10 +24,11 @@ function Navbar() {
     <header className="wh-header">
       <div className="wh-container wh-nav-inner">
         <Link to="/" className="wh-brand" onClick={handleClose}>
-          <span className="wh-brand-mark" aria-hidden="true">
-            ✿
+          <img src={wellherLogo} alt="" className="wh-brand-logo" />
+          <span className="wh-brand-text">
+            <span className="wh-brand-name">WellHer</span>
+            <span className="wh-brand-tagline">Healthy You, Happier You</span>
           </span>
-          <span>WellHer</span>
         </Link>
 
         <button

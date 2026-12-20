@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import wellherLogo from '../assets/wellher-lotus.svg'
 import './Footer.css'
 
 const CURRENT_YEAR = new Date().getFullYear()
@@ -9,7 +10,10 @@ function Footer() {
       <div className="wh-container">
         <div className="wh-footer-inner">
           <div className="wh-footer-brand">
-            <span className="wh-footer-title">WellHer</span>
+            <span className="wh-footer-brand-row">
+              <img src={wellherLogo} alt="" className="wh-footer-logo" />
+              <span className="wh-footer-title">WellHer</span>
+            </span>
             <p className="wh-footer-note">
               One unified platform for nutrition, women&apos;s health, and mental wellbeing.
             </p>
